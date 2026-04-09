@@ -1,0 +1,332 @@
+[
+  {
+    "country": "Germany",
+    "visa_name": "Opportunity Card (Chancenkarte)",
+    "visa_type": "Job Seeker / Work",
+    "target_professions": ["IT", "Healthcare", "Engineering", "Trades"],
+    "minimum_salary": "None initially; subsequent EU Blue Card requires €41,041+ (shortage) / €45,300 (standard)",
+    "minimum_savings": "€1,027 per month (approx. €12,324 deposited in a German Blocked Account)",
+    "processing_time": "1 - 3 months",
+    "official_requirements": [
+      "Recognized University degree OR minimum 2 years of vocational training",
+      "German A1 OR English B2",
+      "Score at least 6 points on the German Points System"
+    ],
+    "application_steps": [
+      "Verify degree via Anabin or apply for Statement of Comparability via ZAB",
+      "Open Blocked Account (e.g. Expatrio, Coracle)",
+      "Book Embassy appointment at TLS Contact Cairo",
+      "Submit VIDEX application form"
+    ],
+    "egypt_specific_steps": [
+      "MFA and Embassy legalization of degree",
+      "ZAB processing often requires certified translations from Goethe localized translators"
+    ],
+    "official_links": [
+      "https://www.make-it-in-germany.com/en/visa-residence/types/jobhunters-opportunity-card",
+      "https://videx.diplo.de/videx/"
+    ],
+    "job_sources": [
+      "https://jobboerse.arbeitsagentur.de/",
+      "https://www.honeypot.io/"
+    ],
+    "probability_factors": { "demand": 0.9, "budget_barrier": 0.8, "language_barrier": 0.6 }
+  },
+  {
+    "country": "United Kingdom",
+    "visa_name": "Health and Care Worker Visa",
+    "visa_type": "Skilled Worker",
+    "target_professions": ["Medical Practitioner", "Nurse", "Pharmacist", "Care Worker"],
+    "minimum_salary": "Generally £23,200 per year (varies by NHS pay bands)",
+    "minimum_savings": "£1,270 (unless employer certifies maintenance)",
+    "processing_time": "3 weeks",
+    "official_requirements": [
+      "Certificate of Sponsorship (CoS) from a UK licensed employer",
+      "Knowledge of English (IELTS typically B1 or B2 depending on role)",
+      "Tuberculosis test results"
+    ],
+    "application_steps": [
+      "Secure job offer with an approved UK health/social care employer",
+      "Receive Certificate of Sponsorship number",
+      "Take TB Test at IOM Cairo",
+      "Apply online on gov.uk and pay reduced application fee (Immigration Health Surcharge is exempt)",
+      "Provide biometrics at TLScontact in Egypt"
+    ],
+    "egypt_specific_steps": [
+      "TB Test must be from specific UK-approved clinics in Cairo",
+      "Professional registration (e.g., NMC for nurses) may require passing CBT/OSCE exams prior"
+    ],
+    "official_links": [
+      "https://www.gov.uk/health-care-worker-visa",
+      "https://www.jobs.nhs.uk/"
+    ],
+    "job_sources": [
+      "https://www.healthcareers.nhs.uk/",
+      "https://www.healthjobsuk.com/"
+    ],
+    "probability_factors": { "demand": 0.95, "budget_barrier": 0.3, "language_barrier": 0.8 }
+  },
+  {
+    "country": "Canada",
+    "visa_name": "Express Entry (Federal Skilled Worker)",
+    "visa_type": "Permanent Residency",
+    "target_professions": ["IT", "Engineering", "Finance", "Healthcare", "Trades"],
+    "minimum_salary": "N/A (Points based on CRS)",
+    "minimum_savings": "CAD $13,757 for single applicant",
+    "processing_time": "6 months",
+    "official_requirements": [
+      "Minimum 67/100 points on FSW grid (Age, Education, Work Experience, English/French)",
+      "ECA (Educational Credential Assessment) report",
+      "IELTS General Training or CELPIP (CLB 7 minimum)"
+    ],
+    "application_steps": [
+      "Obtain ECA from WES or similar organization",
+      "Take IELTS/TEF tests",
+      "Create Express Entry profile. Receive CRS score.",
+      "Receive ITA (Invitation to Apply) in a draw",
+      "Submit PR application (eAPR) with medicals and police checks"
+    ],
+    "egypt_specific_steps": [
+      "Fesh w Tashbeeh (Police Certificate) translated to English",
+      "Medical exam by IRCC-approved panel physician in Cairo/Alexandria"
+    ],
+    "official_links": [
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+    ],
+    "job_sources": [
+      "https://www.jobbank.gc.ca/",
+      "https://ca.indeed.com/"
+    ],
+    "probability_factors": { "demand": 0.8, "budget_barrier": 0.7, "language_barrier": 0.9 }
+  },
+  {
+    "country": "Saudi Arabia",
+    "visa_name": "Work Visa (Iqama)",
+    "visa_type": "Work / Sponsorship",
+    "target_professions": ["Healthcare", "Engineering", "Education", "Construction"],
+    "minimum_salary": "Varies by contract; typically SAR 4,000+ for skilled, minimum set by labor laws.",
+    "minimum_savings": "None required from applicant (Employer sponsors)",
+    "processing_time": "1 - 3 weeks",
+    "official_requirements": [
+      "Authenticated employment contract via Qiwa portal",
+      "Medical fitness certificate from GAMCA",
+      "Police clearance certificate (Fesh w Tashbeeh)"
+    ],
+    "application_steps": [
+      "Employer applies for Work Visa number",
+      "Receive Qiwa contract",
+      "Take medical exam at GAMCA approved center",
+      "Submit passport to VFS Tasheel in Cairo for biometrics and stamping"
+    ],
+    "egypt_specific_steps": [
+      "Degree must be verified by the Saudi Cultural Attaché in Cairo (Mulhaqia) and MFA",
+      "Biometric enrollment via VFS Tasheel"
+    ],
+    "official_links": [
+      "https://qiwa.sa/",
+      "https://visa.mofa.gov.sa/"
+    ],
+    "job_sources": [
+      "https://www.bayt.com/en/saudi-arabia/",
+      "https://sa.indeed.com/"
+    ],
+    "probability_factors": { "demand": 0.9, "budget_barrier": 0.1, "language_barrier": 0.2 }
+  },
+  {
+    "country": "Portugal",
+    "visa_name": "Job Seeker Visa",
+    "visa_type": "Job Seeker",
+    "target_professions": ["Hospitality", "Agriculture", "Construction", "IT"],
+    "minimum_salary": "N/A while seeking; Portuguese minimum wage is approx. €820/month if hired",
+    "minimum_savings": "3x Portuguese minimum wage (Total approx. €2,460)",
+    "processing_time": "1 - 2 months",
+    "official_requirements": [
+      "Proof of financial resources",
+      "Return flight ticket",
+      "Travel insurance",
+      "Declaration of intent to register with IEFP (Employment Institute)"
+    ],
+    "application_steps": [
+      "Register intent on IEFP portal online",
+      "Gather financial proofs, police clearance, and return ticket",
+      "Book at VFS Global Portugal in Egypt",
+      "Enter Portugal and find work within 120 days"
+    ],
+    "egypt_specific_steps": [
+      "Fesh w Tashbeeh legalized by MFA and Portuguese Embassy",
+      "VFS Global appointment can be difficult to secure, monitor daily"
+    ],
+    "official_links": [
+      "https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/job-seeker-visa",
+      "https://da.iefp.pt/vcd"
+    ],
+    "job_sources": [
+      "https://bep.gov.pt/",
+      "https://www.net-empregos.com/"
+    ],
+    "probability_factors": { "demand": 0.7, "budget_barrier": 0.5, "language_barrier": 0.4 }
+  },
+  {
+    "country": "Poland",
+    "visa_name": "Type D National Work Visa",
+    "visa_type": "Work Visa",
+    "target_professions": ["Construction", "Logistics", "Industrial", "Agriculture"],
+    "minimum_salary": "Polish minimum wage approx. PLN 4,300 gross/month",
+    "minimum_savings": "N/A (Sponsorship)",
+    "processing_time": "1 - 2 months",
+    "official_requirements": [
+      "Work Permit (Zezwolenie na Pracę) from Urząd Wojewódzki issued by employer",
+      "Accommodation proof"
+    ],
+    "application_steps": [
+      "Obtain Work Permit from Polish employer via mail",
+      "Register appointment at VFS Global Poland in Cairo",
+      "Submit application and travel insurance"
+    ],
+    "egypt_specific_steps": [
+      "Beware of scam agencies selling work permits. Validate company on KRS (Polish Court Register).",
+      "MFA legalized police clearance might be requested occasionally."
+    ],
+    "official_links": [
+      "https://www.gov.pl/web/egypt/visas",
+      "https://mos.cudzoziemcy.gov.pl/"
+    ],
+    "job_sources": [
+      "https://www.praca.pl/",
+      "https://www.pracuj.pl/"
+    ],
+    "probability_factors": { "demand": 0.85, "budget_barrier": 0.2, "language_barrier": 0.3 }
+  },
+  {
+    "country": "Japan",
+    "visa_name": "Specified Skilled Worker Visa (SSW / Tokutei Ginou)",
+    "visa_type": "Work",
+    "target_professions": ["Nursing Care", "Agriculture", "Construction", "Food Service", "Manufacturing"],
+    "minimum_salary": "Equal to or higher than equivalent Japanese workers",
+    "minimum_savings": "N/A",
+    "processing_time": "2 - 3 months",
+    "official_requirements": [
+      "Pass the JFT-Basic or JLPT N4 language test",
+      "Pass the specific skill evaluation test for the industry",
+      "Employment contract with a Japanese organization"
+    ],
+    "application_steps": [
+      "Study Japanese and pass N4 level",
+      "Pass the skill exam in Egypt (if held) or online/abroad",
+      "Match with employer/Registered Support Organization (RSO)",
+      "Receive Certificate of Eligibility (CoE)",
+      "Apply for Visa at Japanese Embassy in Cairo"
+    ],
+    "egypt_specific_steps": [
+      "Language and Skill exams availability in Egypt is currently expanding; sometimes applicants travel to take them."
+    ],
+    "official_links": [
+      "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+      "https://www.ssw.go.jp/en/"
+    ],
+    "job_sources": [
+      "https://www.ssw.go.jp/en/",
+      "https://jobs.gaijinpot.com/"
+    ],
+    "probability_factors": { "demand": 0.8, "budget_barrier": 0.3, "language_barrier": 1.0 }
+  },
+  {
+    "country": "United Arab Emirates",
+    "visa_name": "Standard Work Visa (Green/Golden variants for skilled)",
+    "visa_type": "Work",
+    "target_professions": ["All Professions", "IT", "Engineering", "Hospitality"],
+    "minimum_salary": "Negotiable (AED 3,000+ for entry level typically)",
+    "minimum_savings": "None",
+    "processing_time": "1 - 2 weeks",
+    "official_requirements": [
+      "Job offer and employment contract",
+      "MOHRE approval (Ministry of Human Resources)",
+      "Medical test"
+    ],
+    "application_steps": [
+      "Employer applies for Work Permit quota",
+      "Receive Entry Permit (Pink Visa)",
+      "Enter UAE, perform medical fitness test (Emirates ID application)",
+      "Visa stamped on passport or e-visa issued"
+    ],
+    "egypt_specific_steps": [
+      "Higher degrees must be attested by MFA in Egypt AND UAE Embassy in Cairo",
+      "Security checks sometimes require longer processing"
+    ],
+    "official_links": [
+      "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas",
+      "https://www.mohre.gov.ae/"
+    ],
+    "job_sources": [
+      "https://www.linkedin.com/jobs/uae-jobs",
+      "https://www.gulftalent.com/",
+      "https://ae.indeed.com/"
+    ],
+    "probability_factors": { "demand": 0.9, "budget_barrier": 0.2, "language_barrier": 0.1 }
+  },
+  {
+    "country": "Australia",
+    "visa_name": "Skilled Independent Visa (Subclass 189)",
+    "visa_type": "Permanent Residency",
+    "target_professions": ["IT", "Engineering", "Nursing", "Trades"],
+    "minimum_salary": "N/A",
+    "minimum_savings": "N/A explicitly but enough for settlement (~AUD 20,000)",
+    "processing_time": "6 - 12 months",
+    "official_requirements": [
+      "Age under 45",
+      "Competent English (IELTS 6.0 in all bands minimum)",
+      "Positive skills assessment",
+      "Score minimum 65 points on points test"
+    ],
+    "application_steps": [
+      "Get Skills Assessment done by relevant authority (e.g. Engineers Australia, ACS)",
+      "Take English test",
+      "Submit Expression of Interest (EOI) via SkillSelect",
+      "Receive Invitation to Apply",
+      "Apply for Visa"
+    ],
+    "egypt_specific_steps": [
+      "Police certificates from Egypt and any other country lived in for 12 months+",
+      "Medical examination at panel physician (e.g., Anglo American Hospital or IOM)"
+    ],
+    "official_links": [
+      "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189"
+    ],
+    "job_sources": [
+      "https://www.seek.com.au/",
+      "https://www.jora.com.au/"
+    ],
+    "probability_factors": { "demand": 0.7, "budget_barrier": 0.8, "language_barrier": 0.8 }
+  },
+  {
+    "country": "Romania",
+    "visa_name": "Type D/AM Employment Visa",
+    "visa_type": "Work Visa",
+    "target_professions": ["Construction", "Hospitality", "IT", "Agriculture"],
+    "minimum_salary": "Minimum wage approx. RON 3,300 gross/month",
+    "minimum_savings": "N/A (Sponsorship)",
+    "processing_time": "2 - 3 months",
+    "official_requirements": [
+      "Employment authorization issued by General Inspectorate for Immigration (IGI) in Romania",
+      "Police clearance certificate"
+    ],
+    "application_steps": [
+      "Employer obtains work authorization from IGI",
+      "Receive original work authorization in Egypt",
+      "Apply for Visa D/AM at Romanian Embassy in Cairo via evisa.mae.ro portal"
+    ],
+    "egypt_specific_steps": [
+      "Fesh w Tashbeeh translated to Romanian and legalized by MFA and Romanian Embassy",
+      "Medical certificate showing no contagious diseases"
+    ],
+    "official_links": [
+      "https://evisa.mae.ro/",
+      "http://igi.mai.gov.ro/en"
+    ],
+    "job_sources": [
+      "https://www.ejobs.ro/",
+      "https://www.bestjobs.eu/"
+    ],
+    "probability_factors": { "demand": 0.8, "budget_barrier": 0.2, "language_barrier": 0.3 }
+  }
+]

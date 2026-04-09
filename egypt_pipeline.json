@@ -1,0 +1,82 @@
+[
+  {
+    "step_id": 1,
+    "step_name": "Valid Passport Issuance / Renewal",
+    "description": "Ensure passport is directly issued and has at least 6 months validity (ideally 1-2 years for long-term visas).",
+    "location": "Local Passports and Immigration Office (Gawazat) or Abbassiya Main Branch",
+    "estimated_cost_egp": 1200,
+    "processing_time_days": "1 - 4",
+    "dependencies": ["Valid National ID (Bitaqa)"],
+    "post_actions": ["Ready for Visa Application"]
+  },
+  {
+    "step_id": 2,
+    "step_name": "Military Travel Permit (Tasareeh El Safar)",
+    "description": "Mandatory for Egyptian males to exit the country if not finally exempted. Required at the airport, not usually at the embassy.",
+    "location": "Tajneed (Conscription) Administration, Helmiyet El-Zeitoun or Local Tajneed Areas",
+    "estimated_cost_egp": 60,
+    "processing_time_days": "1",
+    "dependencies": ["Passport", "National ID", "Proof of Military Status / Certificate"],
+    "post_actions": ["Carry with Passport to Airport"]
+  },
+  {
+    "step_id": 3,
+    "step_name": "Fesh w Tashbeeh (Criminal Record Certificate)",
+    "description": "Biometric criminal record directed specifically to the destination country's embassy or immigration authority.",
+    "location": "Local Police Station (Qesm) or Abbassiya Criminal Evidence Department",
+    "estimated_cost_egp": 100,
+    "processing_time_days": "1 - 3",
+    "dependencies": ["National ID"],
+    "post_actions": ["Translation", "Ministry of Foreign Affairs (MFA) Legalization"]
+  },
+  {
+    "step_id": 4,
+    "step_name": "Educational / Civil Documents Legalization (MFA)",
+    "description": "Legalizing university degrees, diplomas, birth certificates, and marriage certificates at the Egyptian Ministry of Foreign Affairs (MFA) before presenting to foreign embassies.",
+    "location": "MFA Legalization Offices (Ahmed Orabi, Mohandeseen or Maryland, Heliopolis)",
+    "estimated_cost_egp": 130,
+    "processing_time_days": "1",
+    "dependencies": ["Original Documents stamped by relevant Ministry (e.g., Higher Education)"],
+    "post_actions": ["Translation", "Embassy Legalization"]
+  },
+  {
+    "step_id": 5,
+    "step_name": "Certified Translation",
+    "description": "Translating MFA-legalized documents into the official language of the destination country, performed by an embassy-certified translator.",
+    "location": "Embassy Accredited Translators across Cairo (e.g., Goethe Institut certified translators for Germany)",
+    "estimated_cost_egp": 500,
+    "processing_time_days": "2 - 5",
+    "dependencies": ["MFA Legalized Documents"],
+    "post_actions": ["Embassy Legalization"]
+  },
+  {
+    "step_id": 6,
+    "step_name": "Embassy Legalization",
+    "description": "The destination country's embassy stamps the translated and MFA-legalized documents to recognize them legally.",
+    "location": "Specific Country Embassy (Cairo)",
+    "estimated_cost_egp": 800,
+    "processing_time_days": "3 - 14",
+    "dependencies": ["Certified Translation", "MFA Legalization"],
+    "post_actions": ["Document Verification (e.g., ZAB in Germany)"]
+  },
+  {
+    "step_id": 7,
+    "step_name": "Medical Test / TB Test",
+    "description": "Mandatory medical clearance, often required for Gulf countries (GAMCA) and Anglo countries (e.g., UK requires TB test).",
+    "location": "GAMCA Medical Centers / IOM Centers in Cairo (Zamalek, Maadi)",
+    "estimated_cost_egp": 2500,
+    "processing_time_days": "3 - 7",
+    "dependencies": ["Passport", "Visa Referral (for some countries)"],
+    "post_actions": ["Upload or present with Visa Application"]
+  },
+  {
+    "step_id": 8,
+    "step_name": "Biometrics & Visa Application Submission",
+    "description": "Final submission of the passport and supporting documents to a visa processing agency, including fingerprinting.",
+    "location": "VFS Global, TLScontact, or BLS International Branches in Cairo / Alexandria",
+    "estimated_cost_egp": 2000,
+    "processing_time_days": "1",
+    "dependencies": ["All Complete Documents", "Confirmed Appointment"],
+    "post_actions": ["Wait for Visa Decision"]
+  }
+]

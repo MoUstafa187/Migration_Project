@@ -1,0 +1,76 @@
+{
+  "scoring_parameters": {
+    "age_score": {
+      "weight": 1.5,
+      "description": "Favors younger candidates according to global points-based systems (e.g., Canada CRS, UK, Germany).",
+      "logic": [
+        { "range": "18-25", "points": 100 },
+        { "range": "26-32", "points": 90 },
+        { "range": "33-35", "points": 80 },
+        { "range": "36-40", "points": 50 },
+        { "range": "41-45", "points": 20 },
+        { "range": "46+", "points": 0 }
+      ]
+    },
+    "education_score": {
+      "weight": 2.0,
+      "description": "Scores based on highest verified academic or vocational qualification.",
+      "logic": [
+        { "level": "PhD / Doctorate", "points": 100 },
+        { "level": "Master's Degree", "points": 90 },
+        { "level": "Bachelor's Degree (STEM / Medical)", "points": 85 },
+        { "level": "Bachelor's Degree (Other)", "points": 70 },
+        { "level": "Vocational / Trade Certificate (Recognized)", "points": 75 },
+        { "level": "High School", "points": 30 }
+      ]
+    },
+    "english_score": {
+      "weight": 1.8,
+      "description": "Based on official IELTS/TOEFL scores. Similar logic applies to other languages (e.g., German Goethe certificates).",
+      "logic": [
+        { "level": "Native / C2", "points": 100 },
+        { "level": "C1 (IELTS 7.0 - 8.0)", "points": 90 },
+        { "level": "B2 (IELTS 5.5 - 6.5)", "points": 70 },
+        { "level": "B1 (IELTS 4.0 - 5.0)", "points": 40 },
+        { "level": "A2 / A1", "points": 10 },
+        { "level": "None", "points": 0 }
+      ]
+    },
+    "budget_score": {
+      "weight": 1.2,
+      "description": "Scores the user's available funds against the country's minimum savings threshold (e.g., blocked accounts).",
+      "logic": [
+        { "condition": "Savings >= 150% of minimum requirement", "points": 100 },
+        { "condition": "Savings >= 100% of minimum requirement", "points": 80 },
+        { "condition": "Savings >= 50% of minimum requirement", "points": 40 },
+        { "condition": "Savings < 50% of minimum requirement", "points": 0 }
+      ]
+    },
+    "profession_score": {
+      "weight": 2.5,
+      "description": "Highly weighted. Matches profession against destination country Shortage Occupation List.",
+      "logic": [
+        { "condition": "Critical Shortage (e.g., Nurses, IT, Engineers, Specific Trades)", "points": 100 },
+        { "condition": "Moderate Demand", "points": 60 },
+        { "condition": "Oversupplied / Low Demand", "points": 20 },
+        { "condition": "Restricted Profession (requires local license before entry)", "points": 10 }
+      ]
+    },
+    "bilateral_agreement_score": {
+      "weight": 2.0,
+      "description": "Bonuses for Egyptian citizens based on active government labor agreements.",
+      "logic": [
+        { "condition": "Active Agreement (e.g., Greece, Italy seasonal, Saudi Qiwa)", "points": 100 },
+        { "condition": "No Specific Agreement", "points": 50 }
+      ]
+    }
+  },
+  "overall_probability": {
+    "calculation": "Weighted sum of all normalized parameters.",
+    "thresholds": {
+      "high_probability": "Score >= 80",
+      "medium_probability": "Score >= 55 and Score < 80",
+      "low_probability": "Score < 55"
+    }
+  }
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "step_id": 1,
+    "step_name": "Valid Passport Issuance / Renewal",
+    "icon": "🛂",
+    "description": "Ensure passport is directly issued and has at least 6 months validity. Machine-readable biometric passport required for all destinations.",
+    "location": "Local Gawazat Office or Abbassiya Main Branch, Cairo",
+    "estimated_cost_egp": 1200,
+    "processing_time_days": "1 – 4",
+    "dependencies": ["Valid National ID (Bitaqa)"],
+    "post_actions": ["Ready for Visa Application"],
+    "warnings": []
+  },
+  {
+    "step_id": 2,
+    "step_name": "Military Travel Permit (Tarshek)",
+    "icon": "🎖️",
+    "description": "MANDATORY for all Egyptian males. The inability to secure a Tarshek is the single largest cause of deployment failure for young male talent. Must be resolved BEFORE any visa processing.",
+    "location": "Tajneed Administration — Helmiyet El-Zeitoun or local Tajneed area",
+    "estimated_cost_egp": 60,
+    "processing_time_days": "1 – 7",
+    "dependencies": ["Passport", "National ID", "Proof of Military Status"],
+    "post_actions": ["Carry with Passport to Airport"],
+    "warnings": ["SYSTEM RULE: Block ALL further visa processing until Tarshek is resolved"],
+    "conditional_routes": [
+      {
+        "condition": "Male, resides abroad / evaded conscription (ages 19–30 or over 30)",
+        "action": "Pay $5,000 settlement fee via Banque Misr Abu Dhabi branch",
+        "portal": "https://tagneedinit.gov.eg",
+        "required_documents": ["National ID copy", "Passport copy", "Date of birth", "Military ID number (if applicable)", "Exact date of exit from Egypt"],
+        "note": "Re-launched continuously by government — active window running in 2026"
+      },
+      {
+        "condition": "Male, over 30 domestically, facing military tribunal for evasion",
+        "action": "Submit settlement documents to Ministry of Defense tribunal",
+        "required_documents": ["Computerized birth certificate", "Original power of attorney", "Criminal record certificate (Fesh w Tashbeeh)"],
+        "note": "Tribunal process resolves legal status permanently"
+      },
+      {
+        "condition": "Male, under 30 domestically, eligible for conscription",
+        "action": "Report for medical examination per current batch schedule",
+        "note": "April 2026 batch: Higher education graduates (born before 2005) — medical exams Jan 1–24. Post-secondary holders — Feb 25 to Mar 1.",
+        "required_documents": ["6 Gond form", "University enrollment/dismissal certificate", "National ID"]
+      },
+      {
+        "condition": "Male, completed service / final exemption",
+        "action": "Obtain standard Tarshek with proof of completion",
+        "note": "Straightforward — 1 day processing typically"
+      },
+      {
+        "condition": "Female",
+        "action": "No military requirement — skip this step entirely",
+        "note": "Proceed directly to Step 3"
+      }
+    ]
+  },
+  {
+    "step_id": 3,
+    "step_name": "Fesh w Tashbeeh (Criminal Record Certificate)",
+    "icon": "📋",
+    "description": "Biometric criminal record certificate directed to destination embassy. Must be re-issued for each application (most countries: less than 90 days old).",
+    "location": "Local Police Station (Qesm) or Abbassiya Criminal Evidence Dept",
+    "estimated_cost_egp": 100,
+    "processing_time_days": "1 – 3",
+    "dependencies": ["National ID (Bitaqa)"],
+    "post_actions": ["Translation", "MFA Legalization"],
+    "warnings": ["Portugal requires issuance within last 90 days"]
+  },
+  {
+    "step_id": 4,
+    "step_name": "Degree Authentication (Routing)",
+    "icon": "🎓",
+    "description": "DIFFERENT ROUTES depending on degree origin. Must be completed BEFORE MFA legalization.",
+    "location": "Varies — see conditional routes",
+    "estimated_cost_egp": 500,
+    "processing_time_days": "3 – 14",
+    "dependencies": ["Original degree/diploma/transcript"],
+    "post_actions": ["MFA Legalization (Step 5)"],
+    "warnings": [],
+    "conditional_routes": [
+      {
+        "condition": "Egyptian degree from Egyptian university",
+        "action": "Stamped by Ministry of Higher Education — then proceed to MFA",
+        "location": "Ministry of Higher Education, Cairo"
+      },
+      {
+        "condition": "US degree / American diploma / SAT scores",
+        "action": "Route to Amideast Egypt for authentication — 3 working days. NOTE: Amideast does NOT stamp non-educational docs (HR letters, birth certificates)",
+        "location": "Amideast Egypt office, Cairo"
+      },
+      {
+        "condition": "Other foreign degree (non-Egyptian, non-US)",
+        "action": "Route to Supreme Council of Universities (SCU) for equivalency",
+        "location": "SCU Portal / Office, Cairo"
+      },
+      {
+        "condition": "Germany-bound: Degree recognition for Chancenkarte",
+        "action": "Apply for ZAB Statement of Comparability (university) or DAB (vocational). Check Anabin database first.",
+        "location": "Online via KMK/ZAB Germany"
+      }
+    ]
+  },
+  {
+    "step_id": 5,
+    "step_name": "MFA Legalization (Ministry of Foreign Affairs)",
+    "icon": "🏛️",
+    "description": "All certificates and civil documents must pass through MFA legalization after authentication.",
+    "location": "PRIMARY: 5 Ahmed Orabi St., Mohandeseen, Giza",
+    "estimated_cost_egp": 130,
+    "processing_time_days": "1",
+    "dependencies": ["Authenticated documents from Step 4"],
+    "post_actions": ["Certified Translation (Step 6) or Embassy Legalization (Step 7)"],
+    "warnings": [],
+    "regional_offices": [
+      "5 Ahmed Orabi St., Mohandeseen, Giza (PRIMARY)",
+      "New Administrative Capital (NAC) — Building (C) (inaugurated March 3, 2026)",
+      "Alexandria",
+      "Tanta (Kafr Abdel Aziz)",
+      "Port Said (El Shark District, Mohamed Aly St.)",
+      "Suez (Port Tawfik)",
+      "Beni Suef",
+      "Assyout",
+      "Aswan"
+    ],
+    "uae_digital_route": {
+      "description": "FOR UAE/GCC: Use UAE Pass digital attestation — paperless MoFA + UAE Embassy authentication in 2–3 business days.",
+      "portal": "UAE Pass / UAE MoFA Digital Attestation Service"
+    }
+  },
+  {
+    "step_id": 6,
+    "step_name": "Certified Translation",
+    "icon": "🌐",
+    "description": "Translating MFA-legalized documents into destination country language by accredited translator.",
+    "location": "Embassy Accredited Translators, Cairo",
+    "estimated_cost_egp": 500,
+    "processing_time_days": "2 – 5",
+    "dependencies": ["MFA Legalized Documents (Step 5)"],
+    "post_actions": ["Embassy Legalization (Step 7)"],
+    "warnings": [],
+    "notes": [
+      "Germany: Use Goethe-Institut certified translators",
+      "Italy: Sworn Italian translation required for Decreto Flussi",
+      "Romania: Romanian-certified translation required"
+    ]
+  },
+  {
+    "step_id": 7,
+    "step_name": "Embassy Legalization / Attestation",
+    "icon": "🏢",
+    "description": "Destination embassy stamps translated + MFA-legalized documents.",
+    "location": "Destination Country Embassy in Cairo",
+    "estimated_cost_egp": 800,
+    "processing_time_days": "3 – 14",
+    "dependencies": ["Certified Translation (Step 6)", "MFA Legalization (Step 5)"],
+    "post_actions": ["Document Verification in destination country"],
+    "warnings": [],
+    "notes": [
+      "Saudi Arabia: Mulhaqia (Cultural Attaché) handles degree verification",
+      "UAE: Can use digital UAE Pass attestation (2–3 days)"
+    ]
+  },
+  {
+    "step_id": 8,
+    "step_name": "Medical Test / TB Test / GAMCA",
+    "icon": "🏥",
+    "description": "Mandatory medical clearance. Different countries require different protocols.",
+    "location": "GAMCA / IOM Centers in Cairo",
+    "estimated_cost_egp": 2500,
+    "processing_time_days": "3 – 7",
+    "dependencies": ["Passport", "Visa Referral (some countries)"],
+    "post_actions": ["Upload or present with Visa Application"],
+    "warnings": [],
+    "conditional_routes": [
+      {
+        "condition": "Gulf countries (Saudi Arabia, UAE, Qatar)",
+        "action": "GAMCA medical examination mandatory",
+        "location": "GAMCA-approved centers in Cairo"
+      },
+      {
+        "condition": "United Kingdom",
+        "action": "TB test from IOM-approved UK panel clinic",
+        "location": "IOM Cairo — Zamalek or Maadi"
+      },
+      {
+        "condition": "Canada",
+        "action": "Medical exam by IRCC-approved panel physician",
+        "location": "IRCC panel physicians in Cairo/Alexandria"
+      },
+      {
+        "condition": "Australia",
+        "action": "Medical exam at panel physician",
+        "location": "Anglo American Hospital or IOM Cairo"
+      },
+      {
+        "condition": "Romania / EU",
+        "action": "Medical certificate — no contagious diseases",
+        "location": "Any accredited medical facility"
+      }
+    ]
+  },
+  {
+    "step_id": 9,
+    "step_name": "Biometrics & Visa Submission",
+    "icon": "🖐️",
+    "description": "Final submission of passport and documents to visa agency, including fingerprinting and biometric capture.",
+    "location": "VFS Global / TLScontact / BLS International — Cairo",
+    "estimated_cost_egp": 2000,
+    "processing_time_days": "1",
+    "dependencies": ["ALL completed documents from Steps 1–8", "Confirmed appointment"],
+    "post_actions": ["Wait for Visa Decision"],
+    "warnings": ["Portugal VFS appointments are extremely scarce — monitor daily"],
+    "notes": [
+      "Germany: TLScontact Cairo — VIDEX form required",
+      "UK: TLScontact Egypt",
+      "Romania: evisa.mae.ro + physical submission",
+      "Poland: VFS Global Cairo",
+      "Saudi Arabia: VFS Tasheel Cairo",
+      "Italy: VFS Global / Italian Embassy"
+    ]
+  }
+]

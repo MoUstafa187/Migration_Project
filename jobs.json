@@ -1,0 +1,227 @@
+[
+  {
+    "category": "Construction",
+    "professions": [
+      "Welder",
+      "Electrician",
+      "Plumber",
+      "Carpenter",
+      "Steel Fixer",
+      "Mason",
+      "Scaffolding Worker",
+      "Crane Operator",
+      "Painter",
+      "HVAC Technician",
+      "Site Supervisor",
+      "Surveyor",
+      "Heavy Equipment Operator",
+      "Rigger"
+    ],
+    "target_countries": ["Germany", "Poland", "Romania", "Saudi Arabia", "UAE", "Qatar"],
+    "job_portals": [
+      "https://sa.indeed.com/ (Gulf/Saudi)",
+      "https://uae.jora.com/ (UAE)",
+      "https://www.praca.pl/ (Poland)",
+      "https://www.ejobs.ro/ (Romania)",
+      "https://www.make-it-in-germany.com/en/jobs/job-listings (Germany)",
+      "https://eures.europa.eu/ (EU Wide)",
+      "https://www.stepstone.de/"
+    ]
+  },
+  {
+    "category": "Industrial & Manufacturing",
+    "professions": [
+      "CNC Operator",
+      "Machine Operator",
+      "Industrial Mechanic",
+      "Quality Controller",
+      "Mechatronics Engineer",
+      "Assembly Line Worker",
+      "Forklift Operator",
+      "Production Supervisor",
+      "Textile Worker",
+      "Maintenance Technician",
+      "Toolmaker"
+    ],
+    "target_countries": ["Germany", "Hungary", "Poland", "Japan", "South Korea"],
+    "job_portals": [
+      "https://www.japan-dev.com/ (Japan Technical)",
+      "https://jobboerse.arbeitsagentur.de/ (Germany)",
+      "https://profession.hu/ (Hungary)",
+      "https://www.pracuj.pl/ (Poland)",
+      "https://www.linkedin.com/jobs/"
+    ]
+  },
+  {
+    "category": "Drivers & Logistics",
+    "professions": [
+      "Heavy Truck Driver (CE Class)",
+      "Bus Driver",
+      "Delivery Driver",
+      "Logistics Coordinator",
+      "Warehouse Worker",
+      "Supply Chain Manager",
+      "Fleet Supervisor"
+    ],
+    "target_countries": ["Germany", "Austria", "Canada", "UK"],
+    "job_portals": [
+      "https://www.jobisjob.co.uk/ (UK)",
+      "https://www.jobbank.gc.ca/ (Canada)",
+      "https://uk.indeed.com/Truck-Driver-jobs",
+      "https://www.karriere.at/ (Austria)"
+    ]
+  },
+  {
+    "category": "Healthcare & Medical",
+    "professions": [
+      "Registered Nurse",
+      "Assistant Nurse",
+      "General Practitioner (Doctor)",
+      "Specialist Doctor",
+      "Pharmacist",
+      "Dentist",
+      "Physical Therapist",
+      "Radiology Technician",
+      "Caregiver / Elderly Care Worker",
+      "Lab Technician"
+    ],
+    "target_countries": ["UK", "Germany", "Saudi Arabia", "UAE", "Australia", "New Zealand"],
+    "job_portals": [
+      "https://www.healthjobsuk.com/ (UK NHS)",
+      "https://www.practitioners.mrc.gov.sa/ (Saudi SCFHS/Mumaris API)",
+      "https://www.dha.gov.ae/ (Dubai Health Authority)",
+      "https://www.healthcareers.nhs.uk/ (UK)",
+      "https://www.nursingjobs.com.au/ (Australia)"
+    ]
+  },
+  {
+    "category": "Information Technology (IT) & Software",
+    "professions": [
+      "Frontend Developer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Data Scientist",
+      "DevOps Engineer",
+      "Cloud Architect",
+      "Cybersecurity Analyst",
+      "Network Engineer",
+      "UI/UX Designer",
+      "System Administrator",
+      "QA Engineer",
+      "Product Manager",
+      "Scrum Master"
+    ],
+    "target_countries": ["Germany", "Netherlands", "UK", "Canada", "Estonia", "Japan", "UAE"],
+    "job_portals": [
+      "https://honeypot.io/ (Germany/NL/EU)",
+      "https://relocate.me/ (Global Tech)",
+      "https://otta.com/ (UK/USA)",
+      "https://vanhack.com/ (Canada/Europe)",
+      "https://www.dutchstartupjobs.com/ (Netherlands)"
+    ]
+  },
+  {
+    "category": "Agriculture & Farming",
+    "professions": [
+      "Farm Worker",
+      "Agricultural Engineer",
+      "Tractor Operator",
+      "Greenhouse Worker",
+      "Fruit Picker / Harvester",
+      "Dairy Farm Worker",
+      "Agronomist"
+    ],
+    "target_countries": ["Spain", "Italy", "Greece", "Canada", "Australia", "New Zealand"],
+    "job_portals": [
+      "https://www.pickandpack.ca/ (Canada)",
+      "https://www.backpackerjobboard.com.au/ (Australia)",
+      "https://agrotest.es/ (Spain)",
+      "https://sezonowabiuro.pl/ (Poland/EU Seasonal)"
+    ]
+  },
+  {
+    "category": "Hospitality & Tourism",
+    "professions": [
+      "Chef",
+      "Cook",
+      "Waiter / Waitress",
+      "Hotel Receptionist",
+      "Housekeeper",
+      "Bartender",
+      "Restaurant Manager",
+      "Tour Guide",
+      "Barista",
+      "Event Planner"
+    ],
+    "target_countries": ["UAE", "Qatar", "Saudi Arabia", "Portugal", "Spain", "Malta", "Cyprus"],
+    "job_portals": [
+      "https://www.catererglobal.com/ (Gulf/Global)",
+      "https://www.hospitalityonline.com/",
+      "https://turijobs.com/ (Spain/Portugal)",
+      "https://jobs.maltaward.com/ (Malta)"
+    ]
+  },
+  {
+    "category": "Engineering (Non-IT)",
+    "professions": [
+      "Civil Engineer",
+      "Mechanical Engineer",
+      "Electrical Engineer",
+      "Chemical Engineer",
+      "Environmental Engineer",
+      "Petroleum Engineer",
+      "Aerospace Engineer",
+      "Biomedical Engineer",
+      "Industrial Engineer",
+      "Architecture"
+    ],
+    "target_countries": ["Canada", "Australia", "Germany", "UAE", "Saudi Arabia"],
+    "job_portals": [
+      "https://www.engineeringjobs.com/",
+      "https://www.gulftalent.com/ (Gulf)",
+      "https://www.bayt.com/ (Gulf)",
+      "https://seek.com.au/ (Australia)",
+      "https://www.stepstone.de/ (Germany)"
+    ]
+  },
+  {
+    "category": "Finance & Business Administration",
+    "professions": [
+      "Accountant",
+      "Financial Analyst",
+      "Auditor",
+      "HR Manager",
+      "Sales Representative",
+      "Marketing Manager",
+      "Business Development Manager",
+      "Supply Chain Analyst",
+      "Economist"
+    ],
+    "target_countries": ["UAE", "UK", "Netherlands", "Canada", "Singapore"],
+    "job_portals": [
+      "https://www.efinancialcareers.com/",
+      "https://www.reed.co.uk/ (UK)",
+      "https://www.linkedin.com/jobs/"
+    ]
+  },
+  {
+    "category": "Education & Training",
+    "professions": [
+      "English Teacher",
+      "Arabic Teacher",
+      "University Lecturer",
+      "Special Education Teacher",
+      "Kindergarten Teacher",
+      "Science Teacher",
+      "Mathematics Teacher",
+      "Curriculum Developer",
+      "Vocational Instructor"
+    ],
+    "target_countries": ["UAE", "Qatar", "Saudi Arabia", "Japan", "China", "Kuwait"],
+    "job_portals": [
+      "https://www.tes.com/jobs/ (Global/Gulf)",
+      "https://www.teachaway.com/",
+      "https://gaijinpot.com/ (Japan)"
+    ]
+  }
+]

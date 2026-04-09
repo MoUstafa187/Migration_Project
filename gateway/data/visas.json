@@ -1,0 +1,758 @@
+[
+  {
+    "country": "Germany",
+    "visa_name": "Opportunity Card (Chancenkarte)",
+    "visa_type": "Job Seeker / Points-Based",
+    "target_professions": ["IT", "Healthcare", "Engineering", "Trades", "Mechatronics", "Nursing"],
+    "minimum_salary": "None for Chancenkarte; EU Blue Card requires €41,041+ (shortage) / €45,300 (standard)",
+    "minimum_savings": "€1,091/month (€13,092 annually) via Sperrkonto",
+    "processing_time": "1 – 3 months",
+    "validity": "12 months initial, extendable up to 2 additional years",
+    "work_rights": "Up to 20 hours/week part-time + 2-week trial employment",
+    "official_requirements": [
+      "Recognized university degree OR minimum 2-year vocational training",
+      "German A1 OR English B2 (CEFR-certified: Goethe-Institut, IELTS, TOEFL)",
+      "Minimum 6 points on 2026 Chancenkarte Points Matrix (if qualification not fully recognized)",
+      "Financial self-sufficiency: €1,091/month via blocked account (Sperrkonto), sponsor Verpflichtungserklärung, or part-time contract"
+    ],
+    "points_system": {
+      "description": "Required only if degree is NOT fully recognized in Germany. Minimum 6 points needed.",
+      "criteria": [
+        { "criterion": "Recognized qualification (partial via ZAB DAB)", "points": 4 },
+        { "criterion": "German language skills (B1+)", "points": "1–3" },
+        { "criterion": "English language skills (B2+)", "points": "1" },
+        { "criterion": "Professional experience (2+ years)", "points": "2–3" },
+        { "criterion": "Age under 35", "points": "2" },
+        { "criterion": "Previous stay in Germany", "points": "1" },
+        { "criterion": "Spouse also applying", "points": "1" }
+      ]
+    },
+    "application_steps": [
+      "Step 1: Verify degree via Anabin database or apply for Statement of Comparability from ZAB",
+      "Step 2: For tradesmen — apply for DAB from ZAB to trigger 4-point partial recognition bonus",
+      "Step 3: Open German Blocked Account (Sperrkonto) via Expatrio — deposit €13,092",
+      "Step 4: Book embassy appointment at TLScontact Cairo",
+      "Step 5: Complete VIDEX online application form at videx.diplo.de",
+      "Step 6: Attend embassy appointment with all documents"
+    ],
+    "egypt_specific_steps": [
+      "MFA legalization of degree from Ahmed Orabi office (Mohandeseen) or NAC branch",
+      "ZAB processing requires certified translations from Goethe-Institut accredited translators",
+      "US degrees: Route through Amideast Egypt first (3 business days) before MFA",
+      "Other foreign degrees: Route through Supreme Council of Universities (SCU) for equivalency",
+      "Male applicants: Tarshek (military travel permit) must be resolved before embassy appointment"
+    ],
+    "official_links": [
+      "https://www.make-it-in-germany.com/en/visa-residence/types/jobhunters-opportunity-card",
+      "https://videx.diplo.de/videx/",
+      "https://anabin.kmk.org/",
+      "https://www.kmk.org/zab/central-office-for-foreign-education.html"
+    ],
+    "job_sources": [
+      "https://jobboerse.arbeitsagentur.de/",
+      "https://www.honeypot.io/",
+      "https://www.stepstone.de/",
+      "https://eures.europa.eu/"
+    ],
+    "probability_factors": { "demand": 0.9, "budget_barrier": 0.8, "language_barrier": 0.6 },
+    "legal_reference": "Fachkräfteeinwanderungsgesetz (Skilled Immigration Act) 2023/2024 amendments"
+  },
+  {
+    "country": "United Kingdom",
+    "visa_name": "Skilled Worker Visa",
+    "visa_type": "Employer-Sponsored",
+    "target_professions": ["IT", "Engineering", "Finance", "Healthcare", "Education"],
+    "minimum_salary": "£41,700/year (April 8, 2026). PhD discount: £33,400.",
+    "minimum_savings": "£1,270 for 28 days",
+    "processing_time": "3 – 8 weeks",
+    "validity": "Up to 5 years, leads to ILR",
+    "work_rights": "Full-time for sponsor employer",
+    "official_requirements": [
+      "Certificate of Sponsorship (CoS) from UK licensed sponsor",
+      "Meet April 2026 salary threshold: £41,700/year OR going rate (whichever higher)",
+      "STEM PhD holders: 20% discount (threshold = £33,400)",
+      "English B1 minimum (IELTS UKVI / Trinity)",
+      "TB test from IOM-approved clinic in Cairo",
+      "Criminal record certificate"
+    ],
+    "pay_period_compliance": {
+      "description": "CRITICAL 2026 CHANGE: UK Home Office mandates salary threshold compliance within EVERY individual pay period (monthly), not annualized. Variable-hours workers assessed on rolling 17-week cycle.",
+      "legal_reference": "Statement of Changes to Immigration Rules, April 8, 2026"
+    },
+    "fee_structure_2026": [
+      { "category": "Skilled Worker Visa (up to 3 years)", "pre_april": "£885", "post_april": "£943" },
+      { "category": "Skilled Worker Visa (over 3 years)", "pre_april": "£1,751", "post_april": "£1,865" },
+      { "category": "Immigration Salary List (<3 yrs)", "pre_april": "£590", "post_april": "£628" },
+      { "category": "Immigration Salary List (>3 yrs)", "pre_april": "£1,160", "post_april": "£1,235" },
+      { "category": "Worker Sponsor Licence (Small)", "pre_april": "£574", "post_april": "£611" },
+      { "category": "Worker Sponsor Licence (Large)", "pre_april": "£1,579", "post_april": "£1,682" }
+    ],
+    "application_steps": [
+      "Step 1: Secure job offer from UK licensed sponsor meeting £41,700 threshold",
+      "Step 2: Employer assigns Certificate of Sponsorship (CoS) via SMS",
+      "Step 3: Take TB test at IOM Cairo (Zamalek)",
+      "Step 4: Apply online at gov.uk — pay visa fee + Immigration Health Surcharge (IHS)",
+      "Step 5: Provide biometrics at TLScontact Egypt",
+      "Step 6: Receive decision (typically 3 weeks)"
+    ],
+    "egypt_specific_steps": [
+      "TB Test from IOM Cairo (UK-approved panel clinic) — Zamalek or Maadi",
+      "Fesh w Tashbeeh translated to English and legalized by MFA",
+      "Male applicants: Tarshek must be resolved before travel",
+      "Professional registration may be required (e.g., NMC for nurses — CBT/OSCE exams)"
+    ],
+    "official_links": [
+      "https://www.gov.uk/skilled-worker-visa",
+      "https://www.gov.uk/government/publications/immigration-rules-changes",
+      "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"
+    ],
+    "job_sources": ["https://www.jobs.nhs.uk/", "https://www.reed.co.uk/", "https://uk.indeed.com/", "https://www.totaljobs.com/"],
+    "probability_factors": { "demand": 0.75, "budget_barrier": 0.7, "language_barrier": 0.85 },
+    "legal_reference": "Immigration Rules Appendix Skilled Worker, April 2026 Statement of Changes"
+  },
+  {
+    "country": "United Kingdom",
+    "visa_name": "Health and Care Worker Visa",
+    "visa_type": "Employer-Sponsored (Reduced Fees)",
+    "target_professions": ["Registered Nurse", "Care Worker", "Pharmacist", "Medical Practitioner", "Paramedic", "Occupational Therapist"],
+    "minimum_salary": "£25,000/year (frozen — exempt from £41,700 hike)",
+    "minimum_savings": "£1,270 (unless employer certifies)",
+    "processing_time": "3 weeks",
+    "validity": "Up to 5 years, leads to ILR",
+    "work_rights": "Full-time for sponsor. No Immigration Health Surcharge.",
+    "official_requirements": [
+      "Certificate of Sponsorship from approved health/social care employer",
+      "Salary minimum £25,000/year (significantly lower than general route)",
+      "English B1 (IELTS UKVI)",
+      "TB test from IOM Cairo",
+      "Exempt from IHS — major cost saving"
+    ],
+    "application_steps": [
+      "Step 1: Secure offer from eligible CQC-registered health/care employer",
+      "Step 2: Receive Certificate of Sponsorship",
+      "Step 3: Take TB Test at IOM Cairo",
+      "Step 4: Apply on gov.uk — reduced fee + NO IHS payment",
+      "Step 5: Biometrics at TLScontact"
+    ],
+    "egypt_specific_steps": [
+      "NMC registration for nurses: Must pass CBT + OSCE exam before entry",
+      "TB Test mandatory from IOM-approved clinics in Cairo",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://www.gov.uk/health-care-worker-visa", "https://www.healthcareers.nhs.uk/"],
+    "job_sources": ["https://www.jobs.nhs.uk/", "https://www.healthjobsuk.com/", "https://www.nursingtimes.net/jobs/"],
+    "probability_factors": { "demand": 0.95, "budget_barrier": 0.3, "language_barrier": 0.8 },
+    "legal_reference": "Immigration Rules Appendix Health and Care Worker"
+  },
+  {
+    "country": "Canada",
+    "visa_name": "Express Entry (Federal Skilled Worker)",
+    "visa_type": "Permanent Residency",
+    "target_professions": ["IT", "Engineering", "Finance", "Healthcare", "Trades"],
+    "minimum_salary": "N/A (Points-based CRS system)",
+    "minimum_savings": "CAD $14,690 for single applicant (2026)",
+    "processing_time": "6 months",
+    "validity": "Permanent Residency",
+    "work_rights": "Full unrestricted work rights upon landing",
+    "official_requirements": [
+      "Minimum 67/100 on FSW grid",
+      "ECA report from WES or equivalent",
+      "IELTS General Training or CELPIP (CLB 7 minimum)",
+      "Minimum 1 year continuous full-time skilled work experience"
+    ],
+    "application_steps": [
+      "Step 1: Obtain ECA from WES",
+      "Step 2: Take IELTS General Training or CELPIP",
+      "Step 3: Create Express Entry profile and receive CRS score",
+      "Step 4: Receive Invitation to Apply (ITA) in a draw",
+      "Step 5: Submit PR application with medical exams and police checks",
+      "Step 6: Land in Canada and activate PR"
+    ],
+    "egypt_specific_steps": [
+      "Fesh w Tashbeeh translated to English, legalized by MFA",
+      "Medical exam by IRCC-approved panel physician in Cairo or Alexandria",
+      "Tarshek for males must be resolved before travel"
+    ],
+    "official_links": ["https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"],
+    "job_sources": ["https://www.jobbank.gc.ca/", "https://ca.indeed.com/"],
+    "probability_factors": { "demand": 0.8, "budget_barrier": 0.7, "language_barrier": 0.9 },
+    "legal_reference": "Immigration and Refugee Protection Act (IRPA)"
+  },
+  {
+    "country": "Portugal",
+    "visa_name": "Skilled Work-Seeking Visa (Article 57-A)",
+    "visa_type": "Highly Qualified Job Seeker ONLY",
+    "target_professions": ["IT", "Engineering", "Medical", "Research", "Finance"],
+    "minimum_salary": "N/A while seeking; minimum wage ~€870/month if hired",
+    "minimum_savings": "€3,280 minimum accessible savings",
+    "processing_time": "1 – 2 months (VFS Global Cairo)",
+    "validity": "120 days + one-time 60-day extension",
+    "work_rights": "Can attend interviews and accept employment",
+    "official_requirements": [
+      "CRITICAL: General job seeker visa ABOLISHED by Law No. 61/2025 (effective Oct 23, 2025)",
+      "ONLY Highly Qualified Professionals eligible — ISCED Level 6+ (Bachelor's, Master's, PhD)",
+      "OR: Specialized certifications + 3-5 years exceptional experience",
+      "Minimum €3,280 in accessible savings",
+      "Return flight ticket",
+      "Travel medical insurance (minimum €30,000 coverage)",
+      "Clean criminal record (issued within last 90 days)",
+      "Qualification recognized by AIMA"
+    ],
+    "application_steps": [
+      "Step 1: Verify eligibility — ONLY highly qualified (ISCED 6+)",
+      "Step 2: Gather proof of €3,280 savings, return ticket, insurance (€30k+)",
+      "Step 3: Obtain criminal record (max 90 days old) — legalize via MFA",
+      "Step 4: Book appointment at VFS Global Portugal in Cairo/Alexandria",
+      "Step 5: Submit application with full documentation",
+      "Step 6: Enter Portugal — register with AIMA, find employment within 120+60 days"
+    ],
+    "egypt_specific_steps": [
+      "Fesh w Tashbeeh legalized by MFA AND Portuguese Embassy in Cairo",
+      "Degree evaluated via AIMA or NARIC Portugal for equivalency",
+      "VFS Global appointment slots scarce — monitor daily",
+      "Standard consular applications suspended since Oct 23, 2025 — VFS only"
+    ],
+    "official_links": ["https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/job-seeker-visa"],
+    "job_sources": ["https://bep.gov.pt/", "https://www.net-empregos.com/", "https://pt.indeed.com/"],
+    "probability_factors": { "demand": 0.6, "budget_barrier": 0.5, "language_barrier": 0.4 },
+    "legal_reference": "Law No. 61/2025 amending Portuguese Immigration Act — Article 57-A"
+  },
+  {
+    "country": "Italy",
+    "visa_name": "Decreto Flussi 2026 (Foreign Workers Quota)",
+    "visa_type": "Quota-Based Work Permit",
+    "target_professions": ["Agriculture", "Construction", "Tourism & Hospitality", "Domestic Care", "Manufacturing"],
+    "minimum_salary": "Italian sectoral minimum (CCNL — approx. €1,200–€1,600/month)",
+    "minimum_savings": "N/A (Employer-sponsored)",
+    "processing_time": "Click-Day submission + 1–3 months",
+    "validity": "Up to 2 years (non-seasonal) / 9 months (seasonal)",
+    "work_rights": "Full-time for sponsoring employer",
+    "quota_2026": {
+      "total": 164850,
+      "three_year_cap": "497,550 (2026–2028)",
+      "egypt_status": "PRIORITY NATION — bilateral migration cooperation agreement"
+    },
+    "click_day_dates": [
+      { "date": "January 12, 2026", "category": "Agricultural seasonal workers" },
+      { "date": "February 9, 2026", "category": "Tourism & hospitality seasonal" },
+      { "date": "February 16, 2026", "category": "Standard non-seasonal labor (PRIMARY for Egyptian blue-collar)" },
+      { "date": "February 18, 2026", "category": "Domestic care sector" }
+    ],
+    "official_requirements": [
+      "Employer submits nulla osta via ALI Services Portal",
+      "Housing eligibility certificate (idoneità alloggiativa)",
+      "Mandatory asseveration certificate",
+      "SPID or CIE authentication for portal access",
+      "Egypt = PRIORITY allocation via bilateral agreement",
+      "Pre-filling phase: Oct 23 – Dec 7 of preceding year"
+    ],
+    "application_steps": [
+      "Step 1: Italian employer pre-fills application on ALI Portal (Oct–Dec prefilling window)",
+      "Step 2: Employer obtains nulla osta, idoneità alloggiativa, asseveration certificates",
+      "Step 3: AUTOMATED SUBMISSION at exactly 9:00 AM on designated Click-Day",
+      "Step 4: Ministry of Interior processes within allocated quota",
+      "Step 5: Worker receives work visa authorization",
+      "Step 6: Apply for Type D Work Visa at Italian Embassy Cairo / VFS Global"
+    ],
+    "egypt_specific_steps": [
+      "Egypt is a BILATERAL PRIORITY nation — advantaged quota allocation",
+      "Documents legalized via MFA Ahmed Orabi office or NAC branch",
+      "Fesh w Tashbeeh translated to Italian and legalized",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://portaleservizi.dlci.interno.it/", "https://integrazionemigranti.gov.it/"],
+    "job_sources": ["https://www.cliclavoro.gov.it/", "https://it.indeed.com/", "https://eures.europa.eu/"],
+    "probability_factors": { "demand": 0.85, "budget_barrier": 0.15, "language_barrier": 0.3 },
+    "legal_reference": "Decreto Flussi 2026, DPCM published in Gazzetta Ufficiale"
+  },
+  {
+    "country": "Spain",
+    "visa_name": "GECCO Circular Migration (Seasonal Workers)",
+    "visa_type": "Circular Migration — Seasonal",
+    "target_professions": ["Agriculture", "Construction", "Hospitality"],
+    "minimum_salary": "SMI 2026 approx. €1,134/month x 14 payments",
+    "minimum_savings": "N/A (Employer-managed)",
+    "processing_time": "2 – 4 months",
+    "validity": "Multi-year authorization up to 4 years, max 9 months/year",
+    "work_rights": "Full rights during authorized season. MUST return to Egypt at end.",
+    "official_requirements": [
+      "Egypt signed formal MoU with Spain — included in GECCO framework",
+      "Regulated under Order ISM/1547/2025 for 2026",
+      "Multi-year permits valid up to 4 years",
+      "Maximum 9 months per year in Spain",
+      "Guaranteed return to home country each season",
+      "Spanish employer must pre-apply via GECCO framework"
+    ],
+    "application_steps": [
+      "Step 1: Spanish employer applies through GECCO collective hiring framework",
+      "Step 2: Egyptian worker matched through bilateral channels",
+      "Step 3: Documentation compiled (passport, criminal record, medical)",
+      "Step 4: Multi-year work authorization issued (up to 4 years)",
+      "Step 5: Travel to Spain (max 9 months)",
+      "Step 6: Return to Egypt at end of season — re-deploy next cycle"
+    ],
+    "egypt_specific_steps": [
+      "Egypt has an active MoU with Spain enabling GECCO participation",
+      "All documents legalized via MFA + Spanish Embassy Cairo",
+      "Tarshek for males must be resolved before departure"
+    ],
+    "official_links": ["https://www.boe.es/", "https://extranjeros.inclusion.gob.es/"],
+    "job_sources": ["https://www.sepe.es/", "https://es.indeed.com/", "https://eures.europa.eu/"],
+    "probability_factors": { "demand": 0.8, "budget_barrier": 0.1, "language_barrier": 0.3 },
+    "legal_reference": "Order ISM/1547/2025, Spain-Egypt Bilateral MoU"
+  },
+  {
+    "country": "Spain",
+    "visa_name": "2026 Extraordinary Regularization",
+    "visa_type": "Undocumented Worker Regularization",
+    "target_professions": ["All — for Egyptians already residing informally in Spain"],
+    "minimum_salary": "N/A",
+    "minimum_savings": "N/A",
+    "processing_time": "Active window until June 30, 2026",
+    "validity": "Regularization to legal status",
+    "work_rights": "Full legal work rights upon approval",
+    "official_requirements": [
+      "DEADLINE: Window closes June 30, 2026",
+      "Must have arrived in Spain BEFORE December 31, 2025",
+      "No criminal record in Spain",
+      "Must demonstrate 5+ months continuous residence",
+      "~500,000 migrants eligible under this window"
+    ],
+    "application_steps": [
+      "Step 1: Verify arrival was before Dec 31, 2025",
+      "Step 2: Compile proof of 5+ months residence (empadronamiento, utility bills)",
+      "Step 3: Obtain Spanish criminal record certificate",
+      "Step 4: Submit regularization application before June 30, 2026",
+      "Step 5: Receive legal work authorization upon approval"
+    ],
+    "egypt_specific_steps": [
+      "Fesh w Tashbeeh — can be issued at Egyptian Consulate in Spain",
+      "Contact Egyptian Embassy in Madrid for consular services"
+    ],
+    "official_links": ["https://extranjeros.inclusion.gob.es/", "https://www.inclusion.gob.es/"],
+    "job_sources": [],
+    "probability_factors": { "demand": 1.0, "budget_barrier": 0.0, "language_barrier": 0.2 },
+    "legal_reference": "Spanish Ministry of Inclusion extraordinary regularization decree 2026"
+  },
+  {
+    "country": "Poland",
+    "visa_name": "National Work Visa (Type D) via MOS 2.0",
+    "visa_type": "Work Visa — Shortage Occupations",
+    "target_professions": ["Construction", "Healthcare", "Heavy Truck Drivers (TSL)", "Logistics", "Industrial", "Agriculture"],
+    "minimum_salary": "PLN 4,666 gross/month (2026 minimum)",
+    "minimum_savings": "N/A (Employer sponsors)",
+    "processing_time": "1 – 2 months",
+    "validity": "Up to 3 years",
+    "work_rights": "Full-time for sponsoring employer",
+    "official_requirements": [
+      "Work Permit from Urząd Wojewódzki issued by employer",
+      "329 specific shortage occupations for 2026",
+      "Critical shortages: Construction, Healthcare, TSL (heavy truck drivers)",
+      "MOS 2.0 digital portal MANDATORY from April 4, 2026",
+      "Portal access requires login.gov.pl authentication",
+      "Accommodation proof from employer"
+    ],
+    "application_steps": [
+      "Step 1: Polish employer applies via MOS 2.0 portal (login.gov.pl auth)",
+      "Step 2: Verify profession is on 329 shortage list",
+      "Step 3: Receive original Work Permit in Egypt",
+      "Step 4: Book appointment at VFS Global Poland in Cairo",
+      "Step 5: Submit visa application with travel insurance and work permit"
+    ],
+    "egypt_specific_steps": [
+      "SCAM WARNING: Validate Polish employer on KRS (Court Register) first",
+      "MFA legalized police clearance may be requested",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://www.gov.pl/web/egypt/visas", "https://mos.cudzoziemcy.gov.pl/", "https://login.gov.pl/"],
+    "job_sources": ["https://www.praca.pl/", "https://www.pracuj.pl/", "https://eures.europa.eu/"],
+    "probability_factors": { "demand": 0.85, "budget_barrier": 0.2, "language_barrier": 0.3 },
+    "legal_reference": "Polish MOS 2.0 portal (April 4, 2026), 329 Shortage Occupation List"
+  },
+  {
+    "country": "Romania",
+    "visa_name": "Type D/AM Employment Visa",
+    "visa_type": "Work Visa — Quota-Based",
+    "target_professions": ["Construction", "Logistics", "Goods Handling", "Commerce", "Security", "Hospitality", "IT"],
+    "minimum_salary": "RON 3,700 gross/month (2026 minimum)",
+    "minimum_savings": "N/A (Employer sponsors)",
+    "processing_time": "2 – 3 months",
+    "validity": "Up to 2 years",
+    "work_rights": "Full-time for sponsoring employer",
+    "quota_2026": {
+      "total": 90000,
+      "note": "REDUCED from 100,000 (2025) and 105,000+ (2024). Government prioritizing domestic workforce."
+    },
+    "fee_structure_2026": [
+      { "category": "Permanent / Highly Skilled / Posted Workers", "pre_april": "€100", "post_april": "€100" },
+      { "category": "Seasonal Labor", "pre_april": "€25", "post_april": "€25" }
+    ],
+    "official_requirements": [
+      "Employment authorization from General Inspectorate for Immigration (IGI)",
+      "Employer must prove no qualified Romanian/EU national available",
+      "2026 quota: 90,000 permits (down from 100k)",
+      "Fee: €100 (permanent) or €25 (seasonal) in RON",
+      "Police clearance certificate"
+    ],
+    "application_steps": [
+      "Step 1: Romanian employer obtains work authorization from IGI",
+      "Step 2: IGI verifies labor market test (no EU nationals available)",
+      "Step 3: Employer pays fee (€100 permanent / €25 seasonal)",
+      "Step 4: Original authorization sent to worker in Egypt",
+      "Step 5: Apply for Visa D/AM at Romanian Embassy Cairo via evisa.mae.ro"
+    ],
+    "egypt_specific_steps": [
+      "Fesh w Tashbeeh translated to Romanian, legalized by MFA + Romanian Embassy",
+      "Medical certificate showing no contagious diseases",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://evisa.mae.ro/", "https://igi.mai.gov.ro/"],
+    "job_sources": ["https://www.ejobs.ro/", "https://www.bestjobs.eu/", "https://eures.europa.eu/"],
+    "probability_factors": { "demand": 0.8, "budget_barrier": 0.2, "language_barrier": 0.3 },
+    "legal_reference": "Romanian Government Decision on 2026 non-EU quota (90,000)"
+  },
+  {
+    "country": "Hungary",
+    "visa_name": "Guest Worker Permit (Annex 1 Guarantor Route)",
+    "visa_type": "Work Permit — Loophole Route",
+    "target_professions": ["Construction", "Manufacturing", "Agriculture", "Logistics"],
+    "minimum_salary": "HUF 266,800 gross/month (2026 minimum)",
+    "minimum_savings": "N/A",
+    "processing_time": "2 – 4 months",
+    "validity": "Up to 2 years",
+    "work_rights": "Full-time for sponsoring employer",
+    "official_requirements": [
+      "CRITICAL: Decree 450/2024 limits non-qualified permits to Annex 1 nations ONLY (Georgia, Armenia)",
+      "HOWEVER: Non-Annex 1 nationals (Egypt) CAN work IF a state-recognized organization in Hungary acts as institutional guarantor",
+      "Guarantor assumes legal responsibility for worker departure at permit expiry",
+      "Total foreign worker quota: 35,000 for 2025–2026",
+      "Requires coordination with Egyptian organizations in Budapest"
+    ],
+    "application_steps": [
+      "Step 1: Identify certified Egyptian state organization in Budapest",
+      "Step 2: Organization files guarantor agreement with Hungarian immigration",
+      "Step 3: Hungarian employer applies for Guest Worker Permit with guarantor",
+      "Step 4: Apply for residence permit at Hungarian Embassy Cairo via enterhungary.gov.hu",
+      "Step 5: Submit biometrics and documentation"
+    ],
+    "egypt_specific_steps": [
+      "Requires Egyptian state organizations in Hungary for guarantor arrangement",
+      "MFA legalization of all documents",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://enterhungary.gov.hu/"],
+    "job_sources": ["https://profession.hu/", "https://www.linkedin.com/jobs/"],
+    "probability_factors": { "demand": 0.5, "budget_barrier": 0.15, "language_barrier": 0.3 },
+    "legal_reference": "Government Decree 450/2024, Annex 1 exemption clause"
+  },
+  {
+    "country": "Saudi Arabia",
+    "visa_name": "Work Visa + Skills Verification Program (SVP)",
+    "visa_type": "Employer-Sponsored + Mandatory Skills Test",
+    "target_professions": ["Construction", "Manufacturing", "Electrical", "Mechanical", "Healthcare", "Engineering"],
+    "minimum_salary": "SAR 4,000+ for skilled workers",
+    "minimum_savings": "None (Employer sponsors all costs)",
+    "processing_time": "2 – 6 weeks",
+    "validity": "1–2 years (renewable)",
+    "work_rights": "Full-time for sponsoring employer",
+    "svp_program": {
+      "description": "Skills Verification Program (SVP) is MANDATORY for 1,000+ blue-collar/technical professions across 23 sectors. Overseen by MHRSD + Takamol Holding.",
+      "process": [
+        "Register on Qiwa SVP platform",
+        "Schedule examination at SASO-recognized test center in Egypt",
+        "Pass hands-on trade examination",
+        "Receive SVP certificate — prerequisite for work visa"
+      ],
+      "legal_basis": "Saudi Vision 2030, MHRSD regulations"
+    },
+    "official_requirements": [
+      "Authenticated employment contract via Qiwa portal",
+      "MANDATORY: SVP certificate for technical/blue-collar roles",
+      "Medical fitness from GAMCA-approved center",
+      "Police clearance (Fesh w Tashbeeh)",
+      "Degree verified by Saudi Cultural Attaché (Mulhaqia) + MFA"
+    ],
+    "application_steps": [
+      "Step 1: Employer applies for Work Visa number on Qiwa",
+      "Step 2: Worker registers on Qiwa SVP and schedules trade exam",
+      "Step 3: Pass SVP exam at SASO-certified Egyptian test center",
+      "Step 4: Receive Qiwa contract and SVP certificate",
+      "Step 5: Medical exam at GAMCA-approved center in Cairo",
+      "Step 6: Submit passport to VFS Tasheel Cairo for biometrics"
+    ],
+    "egypt_specific_steps": [
+      "SVP exam taken at SASO-recognized center inside Egypt",
+      "Degree verified by Saudi Mulhaqia in Cairo AND Egyptian MFA",
+      "Biometric enrollment via VFS Tasheel Cairo",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://qiwa.sa/", "https://visa.mofa.gov.sa/", "https://svp.qiwa.sa/"],
+    "job_sources": ["https://www.bayt.com/en/saudi-arabia/", "https://sa.indeed.com/", "https://www.gulftalent.com/"],
+    "probability_factors": { "demand": 0.9, "budget_barrier": 0.1, "language_barrier": 0.2 },
+    "legal_reference": "Saudi Vision 2030, MHRSD SVP regulations"
+  },
+  {
+    "country": "UAE",
+    "visa_name": "Job Exploration Visa",
+    "visa_type": "Elite Job Seeker",
+    "target_professions": ["IT", "Engineering", "Finance", "Management", "Healthcare"],
+    "minimum_salary": "N/A while seeking",
+    "minimum_savings": "AED 3,000 minimum in bank statements",
+    "processing_time": "5 – 10 business days",
+    "validity": "60, 90, or 120 days (selectable)",
+    "work_rights": "Can attend interviews. Must convert to work visa upon employment.",
+    "official_requirements": [
+      "Bachelor's from university ranked in global Top 500 — graduated within last 2 years",
+      "OR: Skills in MOHRE professional skill levels 1–3",
+      "Minimum AED 3,000 in bank statements",
+      "Educational certificates attested by UAE Embassy in Cairo",
+      "Valid passport + Health insurance"
+    ],
+    "application_steps": [
+      "Step 1: Verify university is in Global Top 500 (QS, THE, Shanghai)",
+      "Step 2: Select duration: 60, 90, or 120 days",
+      "Step 3: Get certificates attested by UAE Embassy Cairo",
+      "Step 4: Prepare bank statements showing AED 3,000+",
+      "Step 5: Apply via ICA portal",
+      "Step 6: Enter UAE and interview during validity"
+    ],
+    "egypt_specific_steps": [
+      "Use UAE Pass for paperless digital attestation — 2–3 business days",
+      "Degree attested by Egyptian MFA THEN UAE Embassy Cairo",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://u.ae/en/information-and-services/visa-and-emirates-id/job-exploration-visa", "https://www.mohre.gov.ae/"],
+    "job_sources": ["https://www.gulftalent.com/", "https://ae.indeed.com/", "https://www.linkedin.com/jobs/"],
+    "probability_factors": { "demand": 0.7, "budget_barrier": 0.4, "language_barrier": 0.1 },
+    "legal_reference": "UAE Cabinet Resolution on Job Exploration Entry Permit"
+  },
+  {
+    "country": "UAE",
+    "visa_name": "Standard Work Visa (Green/Golden variants)",
+    "visa_type": "Employer-Sponsored",
+    "target_professions": ["All Professions", "IT", "Engineering", "Hospitality", "Healthcare"],
+    "minimum_salary": "AED 3,000+ entry level",
+    "minimum_savings": "None",
+    "processing_time": "1 – 2 weeks",
+    "validity": "2 years (renewable), Golden: 10 years",
+    "work_rights": "Full-time for sponsoring employer",
+    "official_requirements": [
+      "Job offer and signed employment contract",
+      "MOHRE approval",
+      "Medical fitness test upon arrival",
+      "Emirates ID application"
+    ],
+    "application_steps": [
+      "Step 1: Employer applies for Work Permit quota",
+      "Step 2: Receive Entry Permit (Pink Visa)",
+      "Step 3: Enter UAE and perform medical fitness test",
+      "Step 4: Apply for Emirates ID",
+      "Step 5: Visa stamped or e-visa issued"
+    ],
+    "egypt_specific_steps": [
+      "Degrees attested by MFA Egypt AND UAE Embassy Cairo",
+      "Use UAE Pass for paperless digital attestation (2–3 days)",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas", "https://www.mohre.gov.ae/"],
+    "job_sources": ["https://www.gulftalent.com/", "https://ae.indeed.com/", "https://www.linkedin.com/jobs/"],
+    "probability_factors": { "demand": 0.9, "budget_barrier": 0.2, "language_barrier": 0.1 },
+    "legal_reference": "UAE Labour Law (Federal Decree-Law No. 33/2021)"
+  },
+  {
+    "country": "Greece",
+    "visa_name": "Bilateral Seasonal Agricultural Visa",
+    "visa_type": "Bilateral Treaty — Agricultural Only",
+    "target_professions": ["Agriculture", "Farm Worker", "Harvester", "Greenhouse Worker"],
+    "minimum_salary": "Greek agricultural minimum (~€830/month)",
+    "minimum_savings": "N/A",
+    "processing_time": "1 – 3 months",
+    "validity": "Up to 9 months within 12-month period",
+    "work_rights": "Agricultural sector only",
+    "official_requirements": [
+      "Egypt bilateral MoU with Greece — Law 5275/2026",
+      "Strictly agricultural — capped at 5,000 positions",
+      "Greek employers submit via OPS Migration platform",
+      "ETHEAS facilitates matching",
+      "Visas valid up to 9 months within 12 months"
+    ],
+    "application_steps": [
+      "Step 1: Greek employer submits via OPS Migration platform",
+      "Step 2: ETHEAS matches with Egyptian workers",
+      "Step 3: Worker receives visa authorization",
+      "Step 4: Apply for seasonal visa at Greek Embassy Cairo",
+      "Step 5: Travel to Greece (max 9 months)"
+    ],
+    "egypt_specific_steps": [
+      "Egypt is BILATERAL PRIORITY partner under Law 5275/2026",
+      "Documents legalized via MFA",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://migration.gov.gr/"],
+    "job_sources": ["https://eures.europa.eu/", "https://www.oaed.gr/"],
+    "probability_factors": { "demand": 0.75, "budget_barrier": 0.05, "language_barrier": 0.2 },
+    "legal_reference": "Law 5275/2026, Egypt-Greece Bilateral Agricultural MoU"
+  },
+  {
+    "country": "Slovakia",
+    "visa_name": "Slovakia National Visa (Type D) — Shortage Occupations",
+    "visa_type": "Work Visa",
+    "target_professions": ["Heavy Truck Driver", "Bus Driver", "Healthcare", "Construction", "IT"],
+    "minimum_salary": "€700–€1,800/month (drivers) to €2,200–€3,800 (IT)",
+    "minimum_savings": "N/A",
+    "processing_time": "1 – 3 months",
+    "validity": "Up to 2 years",
+    "work_rights": "Full-time for sponsoring employer",
+    "official_requirements": [
+      "Shortages: truck/bus drivers, healthcare, construction, IT",
+      "International transport drivers MUST hold Code 95 qualification",
+      "Valid employment contract from Slovak employer",
+      "Clean criminal record"
+    ],
+    "application_steps": [
+      "Step 1: Obtain job offer in shortage occupation",
+      "Step 2: For drivers: Obtain Code 95 (Professional Driver CPC)",
+      "Step 3: Compile documentation (contract, police clearance, medical)",
+      "Step 4: Apply at Slovak Embassy or Consulate"
+    ],
+    "egypt_specific_steps": [
+      "Code 95 (CPC) must be obtained/validated for transport roles",
+      "Documents legalized via MFA",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://www.mzv.sk/", "https://www.slovensko.sk/"],
+    "job_sources": ["https://www.profesia.sk/", "https://eures.europa.eu/"],
+    "probability_factors": { "demand": 0.7, "budget_barrier": 0.15, "language_barrier": 0.3 },
+    "legal_reference": "Slovak shortage occupation list 2026"
+  },
+  {
+    "country": "Lithuania",
+    "visa_name": "Lithuania National Visa (Type D) — Shortage Occupations",
+    "visa_type": "Work Visa",
+    "target_professions": ["IT", "Engineering", "Construction", "Healthcare", "Logistics", "Manufacturing"],
+    "minimum_salary": "€924/month (2026 minimum)",
+    "minimum_savings": "N/A",
+    "processing_time": "1 – 3 months",
+    "validity": "Up to 2 years",
+    "work_rights": "Full-time for sponsoring employer",
+    "official_requirements": [
+      "Lithuania added 100 NEW occupations to shortage list for 2026",
+      "Valid employment contract from Lithuanian employer",
+      "Clean criminal record (max 6 months old)",
+      "Accommodation proof"
+    ],
+    "application_steps": [
+      "Step 1: Obtain job offer in shortage occupation",
+      "Step 2: Employer applies at Lithuanian Migration Department",
+      "Step 3: Compile documentation (contract, police, medical, accommodation)",
+      "Step 4: Apply for Type D visa at Lithuanian Embassy or VFS"
+    ],
+    "egypt_specific_steps": [
+      "Documents legalized via MFA",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://www.migracija.lt/"],
+    "job_sources": ["https://www.cvbankas.lt/", "https://eures.europa.eu/"],
+    "probability_factors": { "demand": 0.75, "budget_barrier": 0.15, "language_barrier": 0.35 },
+    "legal_reference": "Lithuanian shortage occupation list 2026 expansion"
+  },
+  {
+    "country": "Australia",
+    "visa_name": "Skilled Independent Visa (Subclass 189)",
+    "visa_type": "Permanent Residency",
+    "target_professions": ["IT", "Engineering", "Nursing", "Trades"],
+    "minimum_salary": "N/A (Points-based)",
+    "minimum_savings": "~AUD 20,000 recommended",
+    "processing_time": "6 – 12 months",
+    "validity": "Permanent Residency",
+    "work_rights": "Full unrestricted work rights",
+    "official_requirements": [
+      "Age under 45",
+      "IELTS 6.0+ in all bands",
+      "Positive skills assessment",
+      "Minimum 65 points on points test"
+    ],
+    "application_steps": [
+      "Step 1: Get Skills Assessment (Engineers Australia, ACS for IT)",
+      "Step 2: Take IELTS or PTE Academic",
+      "Step 3: Submit EOI via SkillSelect",
+      "Step 4: Receive Invitation to Apply",
+      "Step 5: Submit visa application with medical and police checks"
+    ],
+    "egypt_specific_steps": [
+      "Police certificate from Egypt + any country lived 12+ months",
+      "Medical at panel physician (Anglo American Hospital or IOM Cairo)",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189"],
+    "job_sources": ["https://www.seek.com.au/", "https://au.indeed.com/"],
+    "probability_factors": { "demand": 0.7, "budget_barrier": 0.8, "language_barrier": 0.8 },
+    "legal_reference": "Migration Act 1958, Skilled Occupation List"
+  },
+  {
+    "country": "Japan",
+    "visa_name": "Specified Skilled Worker (SSW / Tokutei Ginou)",
+    "visa_type": "Work",
+    "target_professions": ["Nursing Care", "Agriculture", "Construction", "Food Service", "Manufacturing"],
+    "minimum_salary": "Equal to Japanese workers",
+    "minimum_savings": "N/A",
+    "processing_time": "2 – 3 months",
+    "validity": "SSW-i: 5 years. SSW-ii: Renewable indefinitely.",
+    "work_rights": "Full-time in designated sector",
+    "official_requirements": [
+      "Pass JFT-Basic or JLPT N4 language test",
+      "Pass specific skill evaluation test",
+      "Employment contract with Japanese organization",
+      "Registration with Registered Support Organization (RSO)"
+    ],
+    "application_steps": [
+      "Step 1: Study Japanese and pass N4 level",
+      "Step 2: Pass skill exam",
+      "Step 3: Match with employer/RSO",
+      "Step 4: Receive Certificate of Eligibility (CoE)",
+      "Step 5: Apply at Japanese Embassy Cairo"
+    ],
+    "egypt_specific_steps": [
+      "Language/Skill exams availability in Egypt expanding",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://www.ssw.go.jp/en/", "https://www.mofa.go.jp/j_info/visit/visa/index.html"],
+    "job_sources": ["https://www.ssw.go.jp/en/", "https://jobs.gaijinpot.com/"],
+    "probability_factors": { "demand": 0.8, "budget_barrier": 0.3, "language_barrier": 1.0 },
+    "legal_reference": "Immigration Control and Refugee Recognition Act, SSW framework"
+  },
+  {
+    "country": "European Union",
+    "visa_name": "European Solidarity Corps (ESC) Volunteering",
+    "visa_type": "Funded Volunteering (Non-Work)",
+    "target_professions": ["Youth (18–30)", "No profession required"],
+    "minimum_salary": "Fully funded — stipend, accommodation, travel covered",
+    "minimum_savings": "€0 — Program covers all costs",
+    "processing_time": "2 – 4 months",
+    "validity": "2 – 12 months per project",
+    "work_rights": "Volunteering only. Leads to EU experience and network.",
+    "official_requirements": [
+      "Age 18 to 30 years",
+      "Egypt is officially listed as eligible non-EU partner country",
+      "2026 priorities: disaster relief, armed conflict support, intergenerational solidarity",
+      "No degree or language level required",
+      "No budget required — fully funded"
+    ],
+    "application_steps": [
+      "Step 1: Create profile on European Solidarity Corps Portal",
+      "Step 2: Search and apply for volunteering projects",
+      "Step 3: Get accepted by hosting organization",
+      "Step 4: Organization arranges visa, travel, accommodation, stipend",
+      "Step 5: Travel to EU host country"
+    ],
+    "egypt_specific_steps": [
+      "Egypt is eligible as non-EU partner country",
+      "Visa support provided by hosting organization",
+      "Tarshek for males must be resolved"
+    ],
+    "official_links": ["https://europa.eu/youth/solidarity_en", "https://youth.europa.eu/"],
+    "job_sources": [],
+    "probability_factors": { "demand": 0.6, "budget_barrier": 0.0, "language_barrier": 0.2 },
+    "legal_reference": "European Solidarity Corps Regulation 2021/888, 2026 funding cycle"
+  }
+]

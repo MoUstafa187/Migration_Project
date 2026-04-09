@@ -1,0 +1,89 @@
+{
+  "scoring_parameters": {
+    "age_score": {
+      "weight": 1.5,
+      "description": "Favors younger candidates. Most systems award max points to age 18–35.",
+      "logic": [
+        { "range": "18-25", "points": 100 },
+        { "range": "26-32", "points": 90 },
+        { "range": "33-35", "points": 80 },
+        { "range": "36-40", "points": 50 },
+        { "range": "41-45", "points": 20 },
+        { "range": "46+", "points": 0 }
+      ]
+    },
+    "education_score": {
+      "weight": 2.0,
+      "description": "ISCED Level 6+ required for Portugal Art 57-A.",
+      "logic": [
+        { "level": "PhD / Doctorate", "points": 100, "key": "phd" },
+        { "level": "Master's Degree", "points": 90, "key": "masters" },
+        { "level": "Bachelor's (STEM/Medical)", "points": 85, "key": "bachelors_stem" },
+        { "level": "Bachelor's Degree", "points": 70, "key": "bachelors" },
+        { "level": "Vocational / Trade Certificate", "points": 75, "key": "vocational" },
+        { "level": "High School", "points": 30, "key": "highschool" }
+      ]
+    },
+    "english_score": {
+      "weight": 1.8,
+      "description": "Germany Chancenkarte: A1 German OR B2 English. UK: B1. Canada: CLB 7.",
+      "logic": [
+        { "level": "Native / C2", "points": 100, "key": "native" },
+        { "level": "C1 (IELTS 7.0-8.0)", "points": 90, "key": "c1" },
+        { "level": "B2 (IELTS 5.5-6.5)", "points": 70, "key": "b2" },
+        { "level": "B1 (IELTS 4.0-5.0)", "points": 40, "key": "b1" },
+        { "level": "A2 / A1", "points": 10, "key": "a2" },
+        { "level": "None", "points": 0, "key": "none" }
+      ]
+    },
+    "budget_score": {
+      "weight": 1.2,
+      "description": "Germany €13,092, Portugal €3,280, Canada CAD $14,690, UK £1,270, UAE AED 3,000.",
+      "logic": [
+        { "condition": "Savings >= 150% of minimum", "points": 100 },
+        { "condition": "Savings >= 100% of minimum", "points": 80 },
+        { "condition": "Savings >= 50% of minimum", "points": 40 },
+        { "condition": "Savings < 50% of minimum", "points": 0 }
+      ]
+    },
+    "profession_score": {
+      "weight": 2.5,
+      "description": "Matches against Shortage Lists: Poland 329, Lithuania 100 new, Saudi SVP 1,000+ trades.",
+      "logic": [
+        { "condition": "Critical Shortage (Nurses, IT, Engineers, Drivers)", "points": 100 },
+        { "condition": "Moderate Demand (construction, hospitality)", "points": 60 },
+        { "condition": "Oversupplied (hairdressers in Poland = balanced)", "points": 20 },
+        { "condition": "Restricted (requires local license)", "points": 10 }
+      ]
+    },
+    "bilateral_agreement_score": {
+      "weight": 2.0,
+      "description": "Egypt bilateral treaties: Italy Flussi, Spain GECCO, Greece Law 5275/2026, Saudi Qiwa.",
+      "logic": [
+        { "condition": "Active Bilateral Agreement", "points": 100 },
+        { "condition": "Indirect favorable relationship", "points": 70 },
+        { "condition": "No Specific Agreement", "points": 50 }
+      ]
+    }
+  },
+  "matching_protocol": {
+    "description": "Deterministic routing rules from the Migration Super-Brain.",
+    "routes": [
+      { "profile": "High capital (€10k+) + Degree (ISCED 6+)", "destinations": ["Germany (Chancenkarte)", "Portugal (Art 57-A)", "UK (Skilled Worker)", "UAE (Job Exploration)", "Canada (Express Entry)"], "priority": "HIGH" },
+      { "profile": "Low capital (<€5k) + Degree", "destinations": ["Lithuania", "Romania", "Poland (MOS 2.0)"], "priority": "MEDIUM-HIGH" },
+      { "profile": "Trades / Blue-Collar", "destinations": ["Poland (329 shortage)", "Slovakia (drivers)", "Saudi Arabia (SVP)", "Italy (Flussi — priority)", "Greece (agricultural)", "Romania"], "priority": "HIGH" },
+      { "profile": "Under 30 + No capital", "destinations": ["European Solidarity Corps (ESC)"], "priority": "ALTERNATIVE" },
+      { "profile": "Healthcare professionals", "destinations": ["UK (Health & Care — £25k)", "Saudi Arabia (SVP)", "Germany"], "priority": "VERY HIGH" },
+      { "profile": "Undocumented in Spain (pre Dec 2025)", "destinations": ["Spain (Regularization — deadline June 30, 2026)"], "priority": "URGENT" }
+    ]
+  },
+  "overall_probability": {
+    "calculation": "Weighted sum: (age×1.5 + education×2.0 + english×1.8 + budget×1.2 + profession×2.5) / total_weight × demand_factor",
+    "thresholds": { "high_probability": "Score >= 75", "medium_probability": "50–74", "low_probability": "Score < 50" }
+  },
+  "pre_flight_check": {
+    "description": "MANDATORY: Validate Egyptian exit readiness before ANY visa recommendations.",
+    "checks": ["Tarshek resolved OR female", "Passport validity >= 6 months", "MFA legalization routing identified"],
+    "hard_stop": "Do NOT proceed to matching if Tarshek is unresolved for male applicants."
+  }
+}
